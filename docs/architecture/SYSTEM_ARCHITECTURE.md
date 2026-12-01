@@ -19,10 +19,10 @@ This avoids premature microservices while preserving the option to extract indep
 | Language | TypeScript | Recommended |
 | UI | Tailwind CSS and accessible components | Recommended |
 | Workspace | pnpm workspaces | Recommended |
-| Database | PostgreSQL | Recommended |
-| ORM | Drizzle ORM | Recommended |
+| Database | Supabase PostgreSQL | Approved |
+| ORM | Drizzle ORM | Approved |
 | Authentication | Supabase Auth | Approved |
-| Database hosting | Supabase PostgreSQL in the separate Sahel Cyber Labs project | Approved |
+| Database hosting | Separate Sahel Cyber Labs Supabase project | Approved |
 | Content | MDX | Recommended |
 | Validation | Zod | Recommended |
 | Unit/integration tests | Vitest | Recommended |
@@ -181,11 +181,11 @@ Each record should include:
 
 ## 10. Current unresolved decisions
 
-- Authentication provider.
-- PostgreSQL hosting provider.
-- Exact dependency versions.
+- Exact dependency versions, subject to compatibility verification.
 - Deployment provider and commercial-use requirements.
 - Content contribution and review policy.
+- Account deletion and retention policy.
+- Future localization and institutional features.
 
 ## 11. Learning progression architecture
 

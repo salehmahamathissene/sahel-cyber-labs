@@ -5,8 +5,8 @@
 
 ## 1. Database principles
 
-- PostgreSQL is the proposed relational database.
-- Drizzle ORM is the proposed schema and migration tool.
+- PostgreSQL is the approved relational database.
+- Drizzle ORM is the approved schema and migration tool.
 - Database constraints enforce important integrity rules.
 - Authorization is enforced server-side.
 - Row Level Security may provide additional protection where supported and correctly configured.
